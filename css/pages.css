@@ -1,0 +1,67 @@
+/* 하위 페이지 */
+.sub .bar{position:sticky}
+.bar a[aria-current=page]{box-shadow:inset 0 -2px #062b2a}
+.sub h1{font-size:calc(clamp(36px,5.2vw,76px) - var(--cut));white-space:normal}
+.sub h2{font-size:calc(clamp(28px,3.4vw,52px) - var(--cut))}
+.sub ul{list-style:none}.sub figure{overflow:hidden;background:#bfe0d9}.sub figure img{width:100%;height:100%;object-fit:cover}
+.top-text{display:flex;justify-content:space-between;align-items:flex-end;gap:32px clamp(32px,8vw,140px);padding:clamp(48px,6vw,92px) var(--pad) clamp(32px,4vw,60px)}
+.top-text p{flex:0 1 25em;font-size:18px}
+.top figure{height:min(68vh,720px)}
+.facts{padding:clamp(48px,6vw,88px) var(--pad) 0}
+.facts dl{justify-content:space-between;flex-wrap:wrap;gap:28px 40px}
+.facts dd{font-size:calc(clamp(24px,2.5vw,36px) - 2px);font-weight:600;letter-spacing:-.03em}
+.pair{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,7vw,120px);align-items:center;padding:clamp(72px,9vw,140px) var(--pad)}
+.pair+.pair{padding-top:0}
+.pair figure{aspect-ratio:5/4;border-radius:22px}.pair.flip figure{order:1}.pair.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.pair h2{margin-bottom:28px}.pair p{max-width:30em;color:var(--mute)}.pair p+p{margin-top:14px}
+.brand{position:relative;isolation:isolate;background:#0d0a08;color:#fff;padding:clamp(88px,11vw,170px) var(--pad)}
+.brand figure{position:absolute;inset:0;z-index:-1;background:none}.brand figure::after{content:"";position:absolute;inset:0;background:rgba(10,8,8,.55)}
+.brand ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px);margin-top:clamp(40px,5vw,72px)}
+.brand h3{margin-bottom:10px}.brand li p{color:#ddd6cf;max-width:24em}
+.ask{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;padding:clamp(80px,10vw,150px) var(--pad)}
+.ask div{flex:0 1 25em}.ask p{margin-bottom:22px;color:var(--mute)}
+.room{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:end;padding:clamp(72px,8vw,130px) var(--pad) 0;scroll-margin-top:0}
+.room-pics{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:10px;height:min(74vh,640px)}
+.room-pics figure{border-radius:22px;min-height:0}
+.room-lead{font-size:20px;font-weight:600;letter-spacing:-.02em;margin:14px 0 10px}.room-text>p:not(.room-lead){color:var(--mute)}
+.room dl{gap:28px;margin:28px 0 24px;flex-wrap:wrap}.room dd{font-size:17px}
+.has{display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin-bottom:30px;font-size:16px}
+.has li{padding-left:16px;position:relative}.has li::before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:#a86a53}
+.compare{padding:clamp(80px,10vw,150px) var(--pad) 0}.table{overflow-x:auto;margin-top:36px}
+table{width:100%;min-width:620px;border-collapse:collapse;text-align:left}
+thead th{font-size:14px;font-weight:400;color:var(--mute);padding-bottom:12px}tbody th{font-weight:600}
+tbody th,tbody td{padding:20px 16px 20px 0;border-top:1px solid var(--line);white-space:nowrap}
+.jump{display:flex;flex-wrap:wrap;gap:10px;padding:32px var(--pad) 0}
+.jump a{display:flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid var(--line);border-radius:99px;font-size:16px;transition:background .25s}.jump a:hover{background:#d5e8e3}
+.tour{padding:clamp(64px,8vw,120px) var(--pad)}
+.tour-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:clamp(28px,3.4vw,48px)}.tour-head p{flex:0 1 24em;color:var(--mute)}
+.cards{display:grid;gap:40px 14px;grid-template-columns:repeat(6,minmax(0,1fr))}
+.cards li{grid-column:span 3}.cards.n5 li:nth-child(n+3){grid-column:span 2}
+.cards figure{aspect-ratio:3/2;border-radius:22px;margin-bottom:18px}.cards.n5 li:nth-child(n+3) figure{aspect-ratio:1}
+.cards figure img{transition:transform .9s var(--ease)}.cards li:hover img{transform:scale(1.03)}
+.cards li p{color:var(--mute);max-width:28em;margin-top:4px}
+.yacht{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#0b2a35;color:#eaf5f2}
+.yacht figure{height:min(92vh,860px);background:#0b2a35}.yacht figure img{object-position:50% 70%}
+.yacht>div{align-self:center;padding:56px var(--pad) 56px clamp(32px,6vw,104px)}.yacht h2{margin-bottom:24px}.yacht p{max-width:29em}.yacht p+p{margin-top:14px}
+.yacht .note{font-size:15px;color:#a9cfc8}.btn-lagoon{margin-top:28px;background:var(--lagoon);color:var(--ink)}.btn-lagoon:hover{background:#b5e6db}
+.route{padding:clamp(72px,9vw,140px) var(--pad) 0}
+.route ol{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(36px,4vw,60px)}
+.route li{position:relative;padding:40px 28px 0 0}
+.route li::before{content:"";position:absolute;left:0;top:0;width:15px;height:15px;border-radius:50%;background:#a86a53}
+.route li:not(:last-child)::after{content:"";position:absolute;left:22px;right:7px;top:4px;height:7px;background:repeating-linear-gradient(90deg,#c08a73 0 4px,transparent 4px 6px)}
+.route li:last-child::before{background:var(--red)}.route li p{color:var(--mute);margin-top:6px}
+.when{display:grid;gap:22px;margin-bottom:32px}.when dt{font-size:18px;font-weight:600;color:var(--ink)}.when dd{font-size:17px;font-weight:400;color:var(--mute);white-space:normal;max-width:30em}
+.hints{margin-top:32px;color:#a9cfc8;display:grid;gap:8px;font-size:16px}
+@media(max-width:860px){
+.top-text,.ask,.tour-head{flex-direction:column;align-items:flex-start;gap:18px}
+.top-text p,.ask div,.tour-head p{flex:none}.top-text p{font-size:17px}
+.top figure{height:54svh}
+.facts dl{display:grid;grid-template-columns:1fr 1fr}
+.pair,.pair.flip,.room,.yacht{grid-template-columns:minmax(0,1fr)}.pair.flip figure{order:0}
+.brand ul{grid-template-columns:minmax(0,1fr)}
+.room-pics{height:auto;aspect-ratio:1}.room-pics figure{border-radius:16px}
+.cards,.cards li,.cards.n5 li:nth-child(n+3){grid-column:auto;grid-template-columns:minmax(0,1fr)}.cards.n5 li:nth-child(n+3) figure{aspect-ratio:3/2}
+.yacht figure{height:60svh}.yacht>div{padding:44px var(--pad) 56px}
+.route ol{grid-template-columns:minmax(0,1fr)}.route li{padding:0 0 32px 40px}.route li::before{top:8px}
+.route li:not(:last-child)::after{left:4px;right:auto;top:30px;bottom:-1px;width:7px;height:auto;background:repeating-linear-gradient(#c08a73 0 4px,transparent 4px 6px)}
+}

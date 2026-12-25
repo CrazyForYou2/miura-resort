@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<title>회원 가입 | 미우라 MIURA</title>
+<link rel="stylesheet" href="board/theme/miura/css/default.css?v=40">
+<link rel="stylesheet" href="board/js/font-awesome/css/font-awesome.min.css">
+<link rel="stylesheet" href="board/theme/miura/skin/member/basic/style.css">
+<link rel="stylesheet" href="board/theme/miura/css/miura.css?v=40">
+
+
+
+
+
+
+
+</head>
+<body class="sub">
+<a class="skip" href="#container">본문으로 건너뛰기</a>
+
+<header class="bar">
+  <a class="logo" href="index.html" aria-label="미우라 처음으로"><img src="images/logo-dark.png" width="978" height="248" alt="MIURA Luxury Resort &amp; Spa"></a>
+  <nav id="menu" aria-label="주 메뉴">
+        <a href="about.html"><span data-t="리조트 소개">리조트 소개</span></a>
+        <a href="rooms.html"><span data-t="객실">객실</span></a>
+        <a href="tours.html"><span data-t="투어">투어</span></a>
+        <a href="gallery.html"><span data-t="갤러리">갤러리</span></a>
+        <a href="notice.html"><span data-t="소식">소식</span></a>
+        <a href="location.html"><span data-t="오시는 길">오시는 길</span></a>
+        <p class="me">
+            <a href="login.html">로그인</a><a href="register.html">회원가입</a>
+          </p>
+  </nav>
+  <a class="btn-gold" href="contact.html">숙박 문의</a>
+  <button type="button" class="burger" aria-expanded="false" aria-controls="menu" aria-label="메뉴 열기"><i></i><i></i></button>
+</header>
+
+<main id="container" class="bo-none">
+  <div class="page-top"><h1 class="page-title">회원 가입</h1></div>
+
+<div class="register">
+	<form id="fregisterform" data-demo="join" onsubmit="return false" autocomplete="off">
+<p class="demo-note">체험용 화면입니다. 적으신 내용은 저장되거나 전송되지 않으니 실제 개인정보는 넣지 마세요.</p>		
+	<div id="register_form" class="form_01">   
+	    <div class="register_form_inner">
+	        <h2>사이트 이용정보 입력</h2>
+	        <ul>
+	            <li>
+	                <label for="reg_mb_id">
+	                	아이디 (필수)
+	                	<button type="button" class="tooltip_icon"><i class="fa fa-question-circle-o" aria-hidden="true"></i><span class="sound_only">설명보기</span></button>
+						<span class="tooltip">영문자, 숫자, _ 만 입력 가능. 최소 3자이상 입력하세요.</span>	                </label>
+	                <input type="text" value="" id="reg_mb_id" required  class="frm_input full_input required " minlength="3" maxlength="20" placeholder="아이디">
+	                <span id="msg_mb_id"></span>
+	            </li>
+	            <li class="half_input left_input margin_input">
+	                <label for="reg_mb_password">비밀번호 (필수)</label>
+	                <input type="password" autocomplete="new-password" id="reg_mb_password" required class="frm_input full_input required" minlength="3" maxlength="20" placeholder="비밀번호">
+				</li>
+	            <li class="half_input left_input">
+	                <label for="reg_mb_password_re">비밀번호 확인 (필수)</label>
+	                <input type="password" autocomplete="new-password" id="reg_mb_password_re" required class="frm_input full_input required" minlength="3" maxlength="20" placeholder="비밀번호 확인">
+	            </li>
+	        </ul>
+	    </div>
+
+<div class="tbl_frm01 tbl_wrap register_form_inner">
+	        <h2>개인정보 입력</h2>
+	        <ul>
+                	            <li>
+	                <label for="reg_mb_name">이름 (필수)</label>
+	                	                <input type="text" id="reg_mb_name" value="" required  class="frm_input full_input required " size="10" maxlength="20" placeholder="이름">
+	            </li>
+	            	            <li>
+	                <label for="reg_mb_nick">
+	                	닉네임 (필수)
+	                	<button type="button" class="tooltip_icon"><i class="fa fa-question-circle-o" aria-hidden="true"></i><span class="sound_only">설명보기</span></button>
+						<span class="tooltip">공백없이 한글,영문,숫자만 입력 가능 (한글2자, 영문4자 이상)<br> 닉네임을 바꾸시면 앞으로 60일 이내에는 변경 할 수 없습니다.</span>
+	                </label>
+                    <input type="text" value="" id="reg_mb_nick" required class="frm_input required nospace full_input" size="10" maxlength="20" placeholder="닉네임">
+                    <span id="msg_mb_nick"></span>	                
+	            </li>
+
+<li>
+	                <label for="reg_mb_email">E-mail (필수)
+
+</label>
+	                <input type="text" value="" id="reg_mb_email" required class="frm_input email full_input required" size="70" maxlength="100" placeholder="E-mail">
+	            </li>
+
+<li>
+	            	            </li>
+
+</ul>
+	    </div>
+
+<div class="tbl_frm01 tbl_wrap register_form_inner">
+	        <h2>기타 개인설정</h2>
+	        <ul>
+
+<li class="chk_box">
+		            <input type="checkbox" value="1" id="reg_mb_open"  class="selec_chk">
+		      		<label for="reg_mb_open">
+		      			<span></span>
+		      			<b class="sound_only">정보공개</b>
+		      		</label>      
+		            <span class="chk_li">다른분들이 나의 정보를 볼 수 있도록 합니다.</span>
+		            <button type="button" class="tooltip_icon"><i class="fa fa-question-circle-o" aria-hidden="true"></i><span class="sound_only">설명보기</span></button>
+		            <span class="tooltip">
+		                정보공개를 바꾸시면 앞으로 0일 이내에는 변경이 안됩니다.
+		            </span> 
+		        </li>		        
+
+</ul>
+	    </div>
+
+
+	</div>
+	<p class="demo-msg" role="alert"></p>
+<div class="btn_confirm">
+	    <a href="index.html" class="btn_close">취소</a>
+	    <button type="submit" id="btn_submit" class="btn_submit" accesskey="s">회원가입</button>
+	</div>
+		</form>
+</div>
+
+<dialog id="consentDialog" aria-labelledby="consentDialogTitle" aria-describedby="consentDialogBody">
+  <form class="cd-card">
+    <header class="cd-head">
+      <h3 id="consentDialogTitle" class="cd-title">안내</h3>
+    </header>
+    <div id="consentDialogBody" class="cd-body"></div>
+    <footer class="cd-actions">
+      <button type="button" class="cd-agree">동의합니다</button>
+      <button value="close" class="cd-close">닫기</button>
+    </footer>
+  </form>
+</dialog>
+
+<style>
+#consentDialog { padding:0; border:none; border-radius:12px; }
+#consentDialog::backdrop { background: rgba(0,0,0,.45); backdrop-filter: blur(5px);}
+.cd-card { min-width: 320px; max-width: 560px; background:#fff; border-radius:12px; }
+.cd-head { display:flex; align-items:center; justify-content:space-between; padding:16px; }
+.cd-title { margin:0; font-size:18px; font-weight:bold; }
+.cd-body { max-height:500px; overflow-y:auto; padding:16px; border-top:1px solid #e6e6e9; border-bottom:1px solid #e6e6e9; line-height:1.6; font-size:14px; color:#222; }
+.cd-actions { display:flex; gap:8px; justify-content:flex-end; padding:12px 16px 16px; }
+.cd-actions .cd-agree { padding:8px 14px; border:1px solid #3a8afd; background:#3a8afd; color:#fff; border-radius:8px; }
+.cd-actions .cd-close { padding:8px 14px; border:1px solid #ccc; background:#fff; color:#111; border-radius:8px; }
+</style>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <p>미우라 프라이빗 아일랜드<br>몰디브 북부 환초</p>
+    <nav aria-label="하단 메뉴"><a href="about.html">리조트 소개</a><a href="rooms.html">객실</a><a href="tours.html">투어</a><a href="gallery.html">갤러리</a><a href="notice.html">소식</a><a href="location.html">오시는 길</a><a href="contact.html">숙박 문의</a></nav>
+    <p class="legal"><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><br>© 2026 MIURA</p>
+  </div>
+  <div class="cnt"><p><span>오늘 방문자</span><b data-c="today">–</b></p><p><span>총 방문자</span><b data-c="total">–</b></p></div>
+  <div class="mega" aria-hidden="true">MIURA</div>
+  <section class="maker" aria-labelledby="maker-t">
+    <div><h2 id="maker-t">홈페이지 제작의뢰</h2><p>미우라 프라이빗 아일랜드는 포트폴리오로 만든 가상의 리조트입니다. 객실, 투어, 소식, 위치는 모두 예시입니다.</p></div>
+    <dl><div><dt>담당자 이름</dt><dd>김태윤</dd></div><div><dt>연락처</dt><dd><a href="tel:010-5959-1793">010-5959-1793</a></dd></div><div><dt>Email</dt><dd><a href="mailto:skainer22@gmail.com">skainer22@gmail.com</a></dd></div></dl>
+    <a class="maker-kk" href="https://open.kakao.com/o/s3hSJZ2i" target="_blank" rel="noopener">카카오톡 1:1 제작 상담</a>
+  </section>
+</footer>
+
+<script src="js/common.js?v=40" defer></script>
+<script src="js/demo.js?v=40" defer></script>
+</body>
+</html>
