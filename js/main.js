@@ -110,6 +110,7 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
   const land=()=>scrollTo({top:range()});
   for(let k=0;k<6;k++)next();
   addEventListener('scroll',wake,{passive:true});addEventListener('resize',wake);
+  $('.film-cue').onclick=()=>scrollBy({top:innerHeight*.9,behavior:'smooth'});
   $('.film-skip').onclick=()=>{cur=.78;land()};
   $$('a[href="#top"]').forEach(a=>a.onclick=e=>{e.preventDefault();land()});
   cur=clamp(target());bar.classList.toggle('away',cur<.8);wake();

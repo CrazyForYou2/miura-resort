@@ -183,9 +183,17 @@ summary{font-size:17px}form{gap:28px 18px}.f{grid-column:1/-1}.send{flex-directi
 .film-poster,#filmCanvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--fx) 50%;transform:translate(calc(var(--mv)*5.6%),calc(var(--mv)*-1.5%)) scale(calc(1 + .16*var(--mv)));transform-origin:42% 63%}
 #filmCanvas{opacity:0}#filmCanvas.on{opacity:1}
 .film-logo{position:absolute;left:50%;top:28px;width:auto;height:46px;translate:-50% 0;opacity:var(--ui)}
-.film-cue{position:absolute;left:50%;bottom:28px;translate:-50% 0;display:grid;justify-items:center;gap:10px;color:#fff;font-size:14px;font-weight:500;opacity:var(--ui);text-shadow:0 1px 10px rgba(30,15,5,.8)}
-.film-cue i{position:relative;overflow:hidden;width:1.5px;height:40px;background:rgba(255,255,255,.35)}
-.film-cue i::after{content:"";position:absolute;inset:0 0 55%;background:#fff;will-change:transform;animation:cue 1.8s ease-in-out infinite}
+.film-cue{position:absolute;left:50%;bottom:26px;translate:-50% 0;display:grid;justify-items:center;gap:12px;padding:8px 14px;border:0;background:none;color:#fff;font-size:19px;font-weight:600;white-space:nowrap;cursor:pointer;opacity:var(--ui);text-shadow:0 1px 12px rgba(30,15,5,.9)}
+.film-cue::before{content:"";position:absolute;inset:-70px -90px -60px;z-index:-1;background:radial-gradient(closest-side,rgba(20,10,4,.62),rgba(20,10,4,.4) 45%,transparent);pointer-events:none}
+.cue-mouse{position:relative;width:36px;height:58px;border:2px solid #fff;border-radius:99px;background:rgba(30,15,5,.28);box-shadow:0 2px 16px rgba(30,15,5,.45)}
+.cue-mouse::after{content:"";position:absolute;left:50%;top:9px;width:5px;height:13px;margin-left:-2.5px;border-radius:9px;background:#fff;animation:cueWheel 1.7s ease-in-out infinite}
+.film-cue i{width:16px;height:16px;margin-top:-6px;border:solid #fff;border-width:0 2.5px 2.5px 0;rotate:45deg;filter:drop-shadow(0 1px 5px rgba(30,15,5,.8));animation:cueArrow 1.7s ease-in-out infinite}
+@keyframes cueWheel{0%{transform:none;opacity:0}12%{transform:none;opacity:1}70%{transform:translateY(20px);opacity:1}88%,100%{transform:translateY(24px);opacity:0}}
+@keyframes cueArrow{0%,100%{transform:none}50%{transform:translate(6px,6px)}}
+.cue-touch{display:none}
+/* 손으로 미는 화면: 점이 위로 밀려 올라가는 모양 */
+@media(pointer:coarse){.cue-pc{display:none}.cue-touch{display:inline}.film-cue i{order:-1;rotate:225deg;margin:0 0 -8px}.cue-mouse::after{top:auto;bottom:7px;width:12px;height:12px;margin-left:-6px;animation-name:cueSwipe}}
+@keyframes cueSwipe{0%{transform:none;opacity:0}12%{transform:none;opacity:1}70%{transform:translateY(-24px);opacity:1}88%,100%{transform:translateY(-28px);opacity:0}}
 @keyframes cue{from{transform:translateY(-110%)}to{transform:translateY(240%)}}
 .film.moved :is(.film-cue,.film-logo){display:none}
 #filmCanvas,.film{will-change:transform,opacity}
@@ -202,7 +210,7 @@ summary{font-size:17px}form{gap:28px 18px}.f{grid-column:1/-1}.send{flex-directi
 .bar.away{transform:translateY(-101%);visibility:hidden;transition:transform .3s ease-in,visibility 0s .3s}
 @media(max-width:860px){
 .film-logo{height:38px;top:22px}
-.film-ctl{right:16px;bottom:22px}.film-ctl button{padding:0 14px}.film-cue{left:20px;translate:0 0;bottom:22px}
+.film-ctl{right:16px;bottom:22px}.film-ctl button{padding:0 14px}.film-cue{bottom:88px;font-size:18px}
 }
 @media(max-width:860px){.island-bg img:nth-child(1){object-position:76% 50%}}
 .film:has(#filmCanvas.on) .film-poster{display:none}
